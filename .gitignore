@@ -1,0 +1,23 @@
+# Data (download from Kaggle, see data/README.md)
+data/*
+!data/README.md
+
+# Notebook outputs & model checkpoints
+reports/hasil_gojek/
+notebooks/checkpoint_lokal/
+checkpoint_lokal/
+*.pt
+*.bin
+*.safetensors
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
